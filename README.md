@@ -9,7 +9,7 @@
 msm8926-common/
 ├── BoardConfigVendor.mk        给 BoardConfig 用的路径宏
 ├── msm8926-common-vendor.mk    PRODUCT_COPY_FILES 列表（由清单生成）
-├── proprietary-files.txt       569 条：路径 + 大小，带 md5
+├── proprietary-files.txt       568 条：路径 + 字节数
 └── proprietary/                解压后的二进制（.gitignore 忽略，不进 git）
 tools/
 ├── extract.py                  从原厂 system.img 提取
